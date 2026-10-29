@@ -10,6 +10,8 @@ Real-time access to Bayut property data - Dubai and UAE listings, off-plan proje
 **RapidAPI:** https://rapidapi.com/happyendpoint/api/uae-real-estate3/
 **Docs:** https://bayutapi.dev
 **Website:** https://happyendpoint.com/library/bayut-api
+**Postman documentation:** https://documenter.getpostman.com/view/56555678/2sBYHVweqr
+**Postman collection (fork and run):** https://www.postman.com/happyendpoints-team/bayut-api
 
 ---
 
