@@ -1058,7 +1058,7 @@ If you need large-scale historical data beyond what the real-time API provides, 
 - CSV and JSON formats
 - Suitable for ML model training, econometric analysis, and large-scale research
 
-Contact: happyendpointhq@gmail.com
+Contact: hello@happyendpoint.com
 Website: https://happyendpoint.com/library/bayut-api
 
 ---
@@ -1123,7 +1123,7 @@ Yes - see the [bayut-api-postman-collection](https://github.com/happyendpointhq/
 - All APIs: https://rapidapi.com/user/happyendpoint
 - Twitter: https://x.com/happyendpointhq
 - Medium: https://medium.com/@happyendpointhq
-- Email: happyendpointhq@gmail.com
+- Email: hello@happyendpoint.com
 
 
 ---
@@ -1197,7 +1197,7 @@ RapidAPI with a free tier.
 - Catalogue: [happyendpoint.com/library](https://happyendpoint.com/library)
 - Datasets: [happyendpoint.com/datasets](https://happyendpoint.com/datasets)
 - Documentation: [docs.happyendpoint.com](https://docs.happyendpoint.com)
-- Contact: happyendpointhq@gmail.com
+- Contact: hello@happyendpoint.com
 
 ## Licence
 
