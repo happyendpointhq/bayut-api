@@ -1128,6 +1128,19 @@ Yes - see the [bayut-api-postman-collection](https://github.com/happyendpointhq/
 
 ---
 
+## No-code scrapers on Apify
+
+Prefer a form to code? We publish two Bayut scrapers on the Apify Store. Fill in the input, run it once or on a schedule, and export the results as JSON, CSV or Excel. Runs are billed to your own Apify account. For live data inside an app, use this API.
+
+| Actor | What it collects |
+|---|---|
+| [UAE Real Estate Agent Scraper](https://apify.com/happyendpoint/uae-real-estate-agent-scraper) | Bayut agent scraper: extract UAE real estate agent profiles and leads: mobile numbers, WhatsApp, agency, RERA licence, TruBroker status and property listings. Search agents by location, name or specialisation in Dubai, Abu Dhabi and across the UAE. Broker lead generation, no proxies. Propertyfinder. |
+| [UAE Real Estate Scraper](https://apify.com/happyendpoint/uae-real-estate-scraper) | Bayut scraper & UAE real estate API: extract live property listings for sale or rent in Dubai, Abu Dhabi and across the UAE: apartments, villas, townhouses, offices and shops. Filter by location, price, bedrooms, type and ready or off-plan. Real-time data, no proxies. Export to CSV. Propertyfinder. |
+
+How to run an actor, step by step: [Apify actors by Happy Endpoint](https://happyendpoint.com/apify-actors?utm_source=github&utm_medium=readme&utm_campaign=bayut-api). All 59 of our actors, for 27 platforms: [happyendpoint-apify-actors](https://github.com/happyendpointhq/happyendpoint-apify-actors).
+
+---
+
 ## Using this API from Claude, Cursor, or another MCP client
 
 RapidAPI hosts an MCP server, so you can query this API from an AI assistant
